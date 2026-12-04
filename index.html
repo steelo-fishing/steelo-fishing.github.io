@@ -67,7 +67,7 @@ h2{font-family:var(--mincho);font-weight:600;color:var(--navy);font-size:clamp(2
 .concept-vert span{display:block;opacity:.55;font-size:.62em;letter-spacing:.5em}
 
 /* scenes */
-.scenes .head{max-width:640px}
+.scenes .head{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(40px,7vw,100px);align-items:end}
 .scene-list{margin-top:64px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .scene{border-top:1px solid var(--navy);padding-top:26px}
 .scene .no{font-family:var(--mincho);font-size:13px;color:var(--navy);letter-spacing:.2em}
@@ -135,6 +135,7 @@ h2{font-family:var(--mincho);font-weight:600;color:var(--navy);font-size:clamp(2
   .hero-art{width:118%;max-width:none;margin-left:-9%}
   .hero-copy{letter-spacing:.24em}
   .concept .grid,.story .grid{grid-template-columns:1fr}
+  .scenes .head{grid-template-columns:1fr;gap:0}
   .concept-vert{writing-mode:horizontal-tb;justify-self:start;letter-spacing:.2em;line-height:1.9;font-size:22px;border-left:2px solid rgba(255,255,255,.5);padding-left:18px}
   .concept-vert span{margin-top:6px}
   .lead{font-size:14px;line-height:2.1}
@@ -330,29 +331,15 @@ h2{letter-spacing:.14em}
     <span class="bgword" aria-hidden="true">LIFESTYLE</span>
     <div class="wrap">
       <div class="head rv">
-        <p class="label"><b>02</b> LIFESTYLE</p>
-        <h2>釣りの日も、<br>いつもの日も。</h2>
-        <p class="lead">水辺で着て、そのまま普段着に。</p>
-      </div>
-      <div class="scene-list">
-        <article class="scene rv">
-          <p class="no">01</p>
-          <h3>釣りの日</h3>
-          <p>朝の水辺へ、気負わずに。</p>
-          <p class="en">FISHING</p>
-        </article>
-        <article class="scene rv">
-          <p class="no">02</p>
-          <h3>いつもの日</h3>
-          <p>買い物も、カフェも、散歩も。</p>
-          <p class="en">EVERYDAY</p>
-        </article>
-        <article class="scene rv">
-          <p class="no">03</p>
-          <h3>休みの日</h3>
-          <p>旅先でも、キャンプでも。</p>
-          <p class="en">HOLIDAY</p>
-        </article>
+        <div>
+          <p class="label"><b>02</b> LIFESTYLE</p>
+          <h2>釣りの日も、<br>いつもの日も。</h2>
+        </div>
+        <p class="lead">
+          朝の水辺へ、気負わずに。<br>
+          買い物も、カフェも、旅先も、そのままで。<br>
+          特別な日のためではなく、毎日のための一着。
+        </p>
       </div>
     </div>
   </section>
